@@ -14,6 +14,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&family=Caveat:wght@400..700&display=swap" rel="stylesheet" />
   <script>
+    //if youre looking here, you shouldnt, imma get you!!!
+    //hours thinking what to do: 20
+    //hours making it: 2
+    //hours debugging: 8
     (function () {
       var root = document.documentElement;
       try {
@@ -149,7 +153,7 @@
     }
     .js [data-reveal].is-visible { opacity: 1; transform: none; }
 
-    /* Header */
+    /* header */
     .site-header {
       position: sticky; top: 0; z-index: 60; background: var(--header-bg);
       -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
@@ -218,7 +222,7 @@
     }
     [data-theme="dark"] .toggle-knob { transform: translateX(16px); }
 
-    /* Buttons */
+    /* buttons */
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 10px;
       min-height: 48px; padding: 13px 22px; border-radius: 999px;
@@ -243,7 +247,7 @@
     }
     .icon-btn:hover { background: var(--accent-soft); border-color: var(--accent-text); transform: translateY(-1px); }
 
-    /* Hero */
+    /*hero */
     .hero {
       position: relative; isolation: isolate;
       padding: clamp(48px, 7vw, 86px) 0 clamp(48px, 6vw, 76px); overflow: clip;
@@ -348,7 +352,7 @@
       50% { opacity: 1; transform: scale(1.1) rotate(4deg); }
     }
 
-    /* Marquee */
+    /* marquee */
     .marquee {
       border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong);
       background: var(--surface-2); overflow: hidden; padding: 13px 0; transition: background-color 0.35s ease;
@@ -365,7 +369,7 @@
     .marquee-item .icon { width: 12px; height: 12px; color: var(--accent-text); fill: currentColor; stroke: none; }
     @keyframes marquee { to { transform: translateX(-50%); } }
 
-    /* Shared section layout */
+    /* shared secton layout */
     .section { position: relative; padding: clamp(64px, 8vw, 104px) 0; border-top: 1px solid var(--line); }
     #essentials, #note { border-top: 0; }
     .section-head {
@@ -400,7 +404,7 @@
     }
     .card-copy { margin-top: 10px; font-size: 13px; line-height: 1.68; color: var(--muted); }
 
-    /* Essentials cards */
+    /* essential card */
     .basics-grid { display: grid; grid-template-columns: 1.04fr 1fr 0.96fr; gap: 18px; align-items: stretch; }
     .basic-card {
       display: flex; flex-direction: column; min-height: 356px; padding: 24px; overflow: hidden; position: relative;
@@ -485,7 +489,7 @@
     .card-link .icon { font-size: 14px; transition: transform 0.2s ease; }
     .card-link:hover .icon { transform: translateX(4px); }
 
-    /* Mixtape */
+    /* mixtapoe */
     .music-grid { display: grid; grid-template-columns: minmax(0, 0.87fr) minmax(0, 1.13fr); gap: 22px; align-items: start; }
     .player {
       position: relative; isolation: isolate; overflow: hidden; padding: clamp(22px, 3vw, 32px);
@@ -680,7 +684,7 @@
     .tracklist-foot span { display: inline-flex; align-items: center; gap: 6px; }
     .tracklist-foot .icon { width: 12px; height: 12px; }
 
-    /* Rat department */
+    /* rat office */
     .rat-grid { display: grid; grid-template-columns: minmax(0, 0.83fr) minmax(0, 1.17fr); gap: 22px; align-items: stretch; }
     .rat-photo-card {
       position: relative; min-height: 480px; border-radius: 26px; overflow: hidden;
@@ -775,7 +779,7 @@
     .stamp-content span { font-family: var(--hand); font-size: 16px; line-height: 1; text-transform: none; letter-spacing: 0; }
     .certificate.is-stamped .stamp { opacity: 0.9; transform: rotate(-16deg) scale(1); }
 
-    /* Letters */
+    /* letters */
     .letters-band {
       position: relative; overflow: clip; padding: clamp(60px, 8vw, 96px) 0;
       background: var(--surface-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
@@ -863,7 +867,7 @@
     }
     .letter-close-cue .icon { width: 11px; height: 11px; }
 
-    /* Note */
+    /* note */
     .note-grid {
       display: grid; grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
       gap: clamp(30px, 5vw, 64px); align-items: center;
@@ -935,7 +939,7 @@
     .signature-hint .icon { width: 12px; height: 12px; }
     .signature-hint.is-saved { color: var(--accent-text); }
 
-    /* Footer */
+    /* footer */
     .site-footer {
       position: relative; overflow: hidden; padding: clamp(52px, 7vw, 82px) 0 26px;
       border-top: 1px solid var(--line); background: var(--surface-2);
@@ -981,7 +985,7 @@
       height: auto; color: var(--ink); opacity: 0.055; pointer-events: none; transform: rotate(-6deg);
     }
 
-    /* Toast */
+    /* toast. */
     .toast {
       position: fixed; z-index: 90; left: 22px; bottom: 22px; max-width: min(360px, calc(100% - 44px));
       padding: 11px 17px; border-radius: 999px; border: 1px solid var(--line-strong);
@@ -991,7 +995,7 @@
     }
     .toast.is-visible { opacity: 1; transform: none; }
 
-    /* Responsive */
+    /* responsive */
     @media (max-width: 1040px) {
       .basics-grid { grid-template-columns: 1fr 1fr; }
       .taste-card { grid-column: 1 / -1; min-height: 0; }
@@ -1571,7 +1575,7 @@
         remove: function (k) { try { window.localStorage.removeItem(k); } catch (e) {} }
       };
 
-      /* Toast */
+      // toast
       var toastEl = $('#toast');
       var toastTimer = 0;
       function showToast(message) {
@@ -1582,7 +1586,7 @@
         toastTimer = window.setTimeout(function () { toastEl.classList.remove('is-visible'); }, 3000);
       }
 
-      /* Theme */
+      // theme
       var themeToggle = $('#theme-toggle');
       var themeMeta = $('#theme-color');
       var themeLabel = $('[data-theme-label]');
@@ -1608,7 +1612,7 @@
         });
       }
 
-      /* Pink shades */
+      // pink shades
       var swatches = $$('.swatch');
       var shadeName = $('#shade-name');
 
@@ -1638,7 +1642,7 @@
         if (matchingSwatch) applyShade(matchingSwatch.dataset.color, matchingSwatch.dataset.name, false);
       }
 
-      /* Rat facts */
+      // rat facts
       var facts = [
         'Rats laugh when they are tickled. It is too high-pitched for us to hear, which makes it feel like a secret.',
         'A group of rats is called a mischief. Extremely accurate.',
@@ -1667,7 +1671,7 @@
       if (factPrev) factPrev.addEventListener('click', function () { stepFact(-1); });
       if (factNext) factNext.addEventListener('click', function () { stepFact(1); });
 
-      /* Mixtape */
+      // "playlist"
       var tracks = [
         { artist: 'Adrianne Lenker', title: 'anything', mood: 'folk', blurb: 'A room, a guitar, and the feeling that someone is being completely honest with you.', src: 'audio/anything.mp3' },
         { artist: 'Kendrick Lamar', title: 'Count Me Out', mood: 'hip-hop', blurb: 'A victory lap that keeps looking inward. The kind of song that makes a walk to the shop feel cinematic.', src: 'audio/count-me-out.mp3' },
@@ -1814,7 +1818,7 @@
       updateFavCount();
       loadTrack(0, false);
 
-      /* Stamp */
+      //stamp
       var stampBtn = $('#stamp-btn');
       var certNote = $('#cert-note');
       var certificate = $('#certificate');
@@ -1834,7 +1838,7 @@
         });
       }
 
-      /* Letters */
+      //letters
       $$('.letter-card').forEach(function (card) {
         card.addEventListener('click', function () {
           var open = card.classList.toggle('is-open');
@@ -1842,7 +1846,7 @@
         });
       });
 
-      /* Signature */
+      //signature
       var signatureInput = $('#signature');
       var signatureHint = $('#signature-hint');
       if (signatureInput) {
@@ -1858,7 +1862,7 @@
         });
       }
 
-      /* Reveal */
+      // reveal
       if ('IntersectionObserver' in window) {
         var revealObserver = new IntersectionObserver(function (entries) {
           entries.forEach(function (entry) {
@@ -1873,7 +1877,7 @@
         $$('[data-reveal]').forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-      /* Nav current */
+      //nav current 
       var navLinks = $$('.nav a');
       if ('IntersectionObserver' in window && navLinks.length) {
         var navObserver = new IntersectionObserver(function (entries) {
@@ -1889,6 +1893,19 @@
           if (href && href.charAt(0) === '#') {
             var target = document.querySelector(href);
             if (target) navObserver.observe(target);
+          }
+        });
+      }
+      //cheese easter egg :3
+      var logoClicks = 0;
+      var cheeseCount = 0;
+      if (logo) {
+        logo.addEventListener('click', function () {
+          logoClicks++;
+          if (logoClicks >= 5) {
+            logoClicks = 0;
+            cheeseCount++;
+            showToast(cheeseCount === 1 ? 'You found a hidden cheese!' : 'You found another hidden cheese!');
           }
         });
       }
